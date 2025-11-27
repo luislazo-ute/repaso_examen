@@ -31,4 +31,14 @@ export class ConsultasVeterinariasController {
   remove(@Param('id') id: string) {
     return this.consultasVeterinariasService.remove(id);
   }
+
+  @Post('calculo-promedio-costo')
+  calculoPromedio(@Body() body: any) {
+    return this.consultasVeterinariasService.calculoPromedio(body.costos, body.limite);
+  }
+
+  @Post('contar-por-especie')
+  contarEspecie(@Body() body: any) {
+    return this.consultasVeterinariasService.contarEspecie(body.consultas, body.filtro);
+  }
 }

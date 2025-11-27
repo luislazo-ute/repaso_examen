@@ -37,4 +37,38 @@ export class ConsultasVeterinariasService {
     if (!consultaVeterinaria) return null;
     return this.consultaVeterinariaRepository.remove(consultaVeterinaria);
   }
+
+  calculoPromedio(costos:number[], limite:number){
+    let lista: number[] = [];
+    let suma = 0;
+
+    costos.forEach(costo=>{
+        if(costo<=limite){
+            lista.push(costo);
+            suma += costo;
+        }
+    });
+
+    const promedio = lista.length? suma/lista.length : 0;
+
+    return{
+        lista : lista,
+        total : suma,
+        promedio : promedio   
+    }
+  }
+
+  contarEspecie(consultas:any[], filtro:string){
+    let total = 0;
+    consultas.forEach(c=>{
+        if(c.especie === filtro){
+            total ++;
+        }
+    });
+    return{
+        especie: filtro,
+        total: total
+    }
+
+  }
 }
