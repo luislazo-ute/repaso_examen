@@ -1,5 +1,5 @@
 import { Controller, Get, Post, Put, Delete, Body, Param } from '@nestjs/common';
-import { ConsultasVeterinariasService } from './consultas_veterinarias.service';
+import { ConsultasVeterinariasService } from './consultas-veterinarias.service';
 import { CreateConsultaVeterinariaDto } from './dto/create-consulta-veterinaria.dto';
 import { UpdateConsultaVeterinariaDto } from './dto/update-consulta-veterinaria.dto';
 

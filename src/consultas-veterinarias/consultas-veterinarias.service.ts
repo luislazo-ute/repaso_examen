@@ -6,7 +6,7 @@ import { CreateConsultaVeterinariaDto } from './dto/create-consulta-veterinaria.
 import { UpdateConsultaVeterinariaDto } from './dto/update-consulta-veterinaria.dto';
 
 @Injectable()
-export class CategoriesService {
+export class ConsultasVeterinariasService {
   constructor(
     @InjectRepository(ConsultaVeterinaria)
     private readonly consultaVeterinariaRepository: Repository<ConsultaVeterinaria>,

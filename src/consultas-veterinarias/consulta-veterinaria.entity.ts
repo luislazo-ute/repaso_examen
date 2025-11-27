@@ -1,10 +1,34 @@
 import { Entity, Column, PrimaryGeneratedColumn } from 'typeorm';
 
-@Entity('categories')
-export class Category {
+@Entity('consultas-veterinarias')
+export class ConsultaVeterinaria {
   @PrimaryGeneratedColumn('uuid')
   id: string;
 
   @Column()
-  name: string;
+  nombreMascota: string;
+
+  @Column()
+  especie: string;
+
+  @Column()
+  edad: number;
+
+  @Column()
+  nombreDueno: string;
+
+  @Column()
+  telefonoContacto: string;
+
+  @Column()
+  fechaConsulta: string;
+
+  @Column()
+  motivoConsulta: string;
+
+  @Column()
+  costoConsulta: number;
+
+  @Column()
+  estado: string;
 }
